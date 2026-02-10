@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <section class="container">
+        <h1>Tabela IMC</h1>
+        
+        <div class="grid">
+            <div class="coluna1">
+                <h2>IMC</h2>
+                <span>Menos do que 18,5</span>
+                <span>Entre 18,5 e 24,9</span>
+                <span>Entre 25 e 29,9</span>
+                <span>Entre 30 e 34,9</span>
+                <span>Entre 35 e 39,9</span>
+                <span>Mais do que 40</span>
+            </div>
+            <div class="coluna2">
+                <h2>Resultado</h2>
+                <span>Abaixo do peso</span>
+                <span>Peso normal</span>
+                <span>Sobrepeso</span>
+                <span>Obesidade grau 1</span>
+                <span>Obesidade grau 2</span>
+                <span>Obesidade grau 3</span>
+            </div>
+        </div>
+
+        <h1>Calcule seu IMC</h1>
+
+        <form id="form" action="">
+            <label for="peso">Peso(Kg):</label>
+            <input type="text" id="peso" placeholder="Quilos">
+
+            <label for="altura">Altura(cm):</label>
+            <input type="text" id="altura" placeholder="Centímetros">
+
+            <button type="submit">Enviar</button>
+        </form>
+        <div class="resultadoDiv"></div>
+    </section>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
